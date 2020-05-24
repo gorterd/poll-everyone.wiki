@@ -38,7 +38,7 @@ Below are the features necessary for a Minimum Viable Product (MVP), along with 
     * User can make participants anonymous (no screen name)
     * User can limit participants to one answer choice
     * User can prevent participants from changing their answer choice
-    1. Test
+    2. Test
     * User can interact with the poll as a participant from the poll view page
     * User does not provide screen name in test view
 ### 6. Group/ungroup questions
