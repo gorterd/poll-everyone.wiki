@@ -1,1 +1,1 @@
-Welcome to the PollEveryone wiki!
+Welcome to the Poll Everyone wiki!
