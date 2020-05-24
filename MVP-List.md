@@ -59,7 +59,7 @@ Below are the features necessary for a Minimum Viable Product (MVP), along with 
 * Presenter can test a text message response in poll view (as an addition to testing a web response)
 * Presenter can configure a poll to only accept web responses, only accept text message responses, or both
 ### Bonus: Reports
-* User can see number of responses to a poll in the `my polls` view, clicking this brings user to the poll results view
+* Users can see the number of responses to a poll in the `my polls` view, clicking this brings a user to the poll's results view
 * Results view includes the following information about the poll's current session / run:
     * Summary: each answer choice and how many people selected it
     * Individual responses: table of each response, with answer choice, screen name of respondent, & time of submission
