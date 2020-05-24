@@ -8,7 +8,7 @@
 | `email`           | string    | not null, indexed, unique      |
 | `password_digest` | string    | not null, unique               |
 | `session_token`   | string    | not null, indexed, unique      |
-| `response_url`           | string    | not null    |
+| `response_url`           | string    | not null, unique    |
 | `activatable_id`        | integer    | optional, indexed, foreign key, polymorphic       |
 | `activatable_type`        | integer    | optional, polymorphic     |
 | `created_at`      | datetime  | not null                       |
