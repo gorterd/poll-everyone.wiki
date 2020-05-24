@@ -64,7 +64,7 @@ Below are the features necessary for a Minimum Viable Product (MVP), along with 
 * Results view includes the following information about the poll's current session / run:
     * Summary: each answer choice and how many people selected it
     * Individual responses: table of each response, with answer choice, screen name of respondent, & time of submission
-* When user clears results, doing so archives all responses from session as a `run` and is viewable in the results poll view (to be implemented with Reports Bonus)
+* When user clears results, doing so archives all responses from session as a `run` and is viewable in the polls' results view 
 * Users can also generate reports for one or more polls
 * To generate report, user selects which polls to include, gives report a name, and (additional bonus) selects the type of report to generate (initially will only be Executive Summary)
 * Executive Summary report includes:
