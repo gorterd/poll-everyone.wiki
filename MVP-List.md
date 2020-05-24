@@ -61,7 +61,7 @@ Below are the features necessary for a Minimum Viable Product (MVP), along with 
 * Presenter can configure a poll to only accept web responses, only accept text message responses, or both
 ### Bonus: Reports
 * User can see number of responses to a poll in the `my polls` view, clicking this brings user to the poll results view
-* Results view includes the following information about the current poll session / run:
+* Results view includes the following information about the poll's current session / run:
     * Summary: each answer choice and how many people selected it
     * Individual responses: table of each response, with answer choice, screen name of respondent, & time of submission
 * When user clears results, doing so archives all responses from session as a `run` and is viewable in the results poll view (to be implemented with Reports Bonus)
