@@ -12,7 +12,7 @@ Below are the features necessary for a Minimum Viable Product (MVP), along with 
 * Users can sign up, login, and logout
 * Users can demo the site via guest login
 * Users can view and update their account settings via a `My settings` page
-* Certain pages are only accessible by logged-in users (`my polls`, `my settings`, poll view)
+* Certain pages / features are only accessible by logged-in users (`My polls`, `My settings`, creating polls)
 ### 3. Questions
 * Users can create multiple-choice polls, with a title and any number of answer choices
 * Users can select one or more answer choices as being correct
