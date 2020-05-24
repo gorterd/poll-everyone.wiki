@@ -56,7 +56,7 @@
 | column name     | date type | details                        |
 |-----------------|:-----------|:--------------------------------|
 | `id`              | integer   | not null, primary key, indexed |
-| `title`           | string    | not null, letter choice (or text, bonus)    |
+| `title`           | string    | not null    |
 | `created_at`      | datetime  | not null                       |
 | `updated_at`      | datetime  | not null                       |
 
