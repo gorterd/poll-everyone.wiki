@@ -1,5 +1,5 @@
 Welcome to the Poll Everyone wiki!
 
 # Poll Everyone Design Docs
-* MVP List
+* [MVP List](/mvp-list)
 * Schema
