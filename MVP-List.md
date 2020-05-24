@@ -51,12 +51,11 @@ Below are the features necessary for a Minimum Viable Product (MVP), along with 
 * User can select multiple polls, individually or by selecting the group, and in bulk: move them, lock/unlock them, create a new group containing them, or ungroup them (move them to the Default group)
 ### 7. Production README
 ### Bonus: Text to answer poll
-* Users can join an active poll (a `session`)by texting a custom keyword associated with the presenter 
-    to a universal Poll Everywhere number
+* Users can join an active poll `session` by texting the presenter's username to a Poll Everyone number
 * Users can interact with a session by using certain keywords:
     * `LEAVE` to leave a session
     * `A`/`B`/etc to select answer choice A, B, etc
-    * `CLEAR`/`UNDO` to clear their answers
+    * `CLEAR`/`UNDO` to clear their response(s)
 * Presenter can test a text message response in poll view (as an addition to testing a web response)
 * Presenter can configure a poll to only accept web responses, only accept text message responses, or both
 ### Bonus: Reports
