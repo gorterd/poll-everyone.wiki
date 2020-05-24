@@ -17,7 +17,8 @@ Below are the features necessary for a Minimum Viable Product (MVP), along with 
 * Users can create multiple-choice polls, with a title and any number of answer choices
 * Users can select one or more answer choices as being correct
 * Users can edit, duplicate, and delete polls they have created
-* Users can edit title, and add, edit, or delete answer choices while creating or editing the poll 
+* Users can edit title, and add, edit, or delete answer choices while creating or editing the poll
+* User can select multiple polls to bulk delete them
 * Polls are automatically categorized into the `Default` group
 ### 4. Web URL for participants to answer poll
 * Users have a custom url where participants can respond to any activated poll of said user
@@ -42,8 +43,14 @@ Below are the features necessary for a Minimum Viable Product (MVP), along with 
     * User can interact with the poll as a participant from the poll view page
     * User does not provide screen name in test view
 ### 6. Group/ungroup questions
+* All polls belong to a group, and by default belong to the 'Default' group
+* User can create, rename, duplicate, and delete groups
+* User can select a group for a poll while creating the poll
+* User can move a poll from one group to another
+* User can select multiple polls and bulk group (create new group and move items to said new group) or ungroup (move to Default group) them
 ### 7. Production README
 ### Bonus: Text to answer poll
+* Users can text a custom number to join a poll, then text their response, or use keyword to clear their response
 ### Bonus: Reports
 ### Bonus: Additional question types, surveys
-## Bonus: Drag & drop
+### Bonus: Drag & drop
