@@ -1,7 +1,7 @@
 # MVP List
 
 Poll Everyone, a clone of [Poll Everywhere](https://www.polleverywhere.com/), is a live polling and multi-question survey web application that allows:
-* participants to answer from their own devices via a custom link or by texting in their answer
+* participants to answer polls from their own devices via a custom link or by texting in their answer
 * audiences and presenters to view results in real time
 * presenters to generate custom reports based on poll and survey data
 
@@ -27,11 +27,12 @@ Below are the features necessary for a Minimum Viable Product (MVP), along with 
 * Participants are prompted to provide a screen name, and can edit their screen name at any time
 * Participants can select one or more answer choices, and can clear their response
 ### 5. Live-updated view of poll results
-* User can access poll view for any poll they have created
+* User can access live poll view for any poll they have created
 * Poll view displays live-updated results from poll responses in the form of a bar graph
 * User can activate or deactivate poll in the poll view
 * User can clear responses
-* User can lock the poll (prevent additional responses)
+* User can toggle locking the poll (prevent additional responses)
+* User can toggle showing the correct response
 * User can display results in full screen
 * User can move onto next and previous poll
 * User can configure and test the poll in poll view
@@ -47,10 +48,33 @@ Below are the features necessary for a Minimum Viable Product (MVP), along with 
 * User can create, rename, duplicate, and delete groups
 * User can select a group for a poll while creating the poll
 * User can move a poll from one group to another
-* User can select multiple polls and bulk group (create new group and move items to said new group) or ungroup (move to Default group) them
+* User can select multiple polls, individually or by selecting the group, and in bulk: move them, lock/unlock them, create a new group containing them, or ungroup them (move them to the Default group)
 ### 7. Production README
 ### Bonus: Text to answer poll
-* Users can text a custom number to join a poll, then text their response, or use keyword to clear their response
+* Users can join an active poll (a `session`)by texting a custom keyword associated with the presenter 
+    to a universal Poll Everywhere number
+* Users can interact with a session by using certain keywords:
+    * `LEAVE` to leave a session
+    * `A`/`B`/etc to select answer choice A, B, etc
+    * `CLEAR`/`UNDO` to clear their answers
+* Presenter can test a text message response in poll view (as an addition to testing a web response)
+* Presenter can configure a poll to only accept web responses, only accept text message responses, or both
 ### Bonus: Reports
+* User can see number of responses to a poll in the `my polls` view, clicking this brings user to the poll results view
+* Results view includes the following information about the current poll session / run:
+    * Summary: each answer choice and how many people selected it
+    * Individual responses: table of each response, with answer choice, screen name of respondent, & time of submission
+* When user clears results, doing so archives all responses from session as a `run` and is viewable in the results poll view (to be implemented with Reports Bonus)
+* Users can also generate reports for one or more polls
+* To generate report, user selects which polls to include, gives report a name, and (additional bonus) selects the type of report to generate (initially will only be Executive Summary)
+* Executive Summary report includes:
+    * Overview information: # participants, # polls, avg responses, avg engagement (%)
+    * Individual summary for each poll: results thumbnail, table of [answer choices | number who chose it | correct / incorrect | percentage who chose it], percent engagement, number of responses
+* In report view, user can add or remove polls & toggle showing all runs vs current run
+* User can see list of all reports on the Reports page, with title, type, # polls, time of most recent response, time since last updated
+* User can create, delete, and sort reports (by title, type, and last updated) on Reports page
 ### Bonus: Additional question types, surveys
-### Bonus: Drag & drop
+* User can create other poll (`activity`) types: open ended questions (participants submit their own text response), Q&A questions (answers can be upvoted or downvoted), word clouds (open ended, duplicate answers appear larger and form a word cloud), and clickable images (user maps particular regions in the image to answer choices, responses are mapped to answer choices by the region in which the participant clicked / tapped)
+* Live poll view displays results according to poll type: text boxes (open ended), answer list with net upvotes (Q&A), word cloud, and image with pins (clickable image)
+* Users can create surveys: a collection of polls that are taken in sequence by participants. Live survey view shows each finished submission as a green bar, number of submissions, and number underway
+* Users can convert groups to surveys and vice versa
