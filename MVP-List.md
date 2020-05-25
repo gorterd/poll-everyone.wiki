@@ -1,11 +1,6 @@
 # MVP List
 
-Poll Everyone, a clone of [Poll Everywhere](https://www.polleverywhere.com/), is a live polling and multi-question survey web application that allows:
-* participants to answer polls from their own devices via a custom link or by texting in their answer
-* audiences and presenters to view results in real time
-* presenters to generate custom reports based on poll and survey data
-
-Below are the features necessary for a Minimum Viable Product (MVP), along with bonus features that add to the core functionality of the application.
+Below are the features necessary for a Minimum Viable Product (MVP), along with bonus features that I'll add if I have enough time.
 
 ### 1. Hosting on Heroku 
 ### 2. New account creation (sign up), login/logout, guest login (demo)
