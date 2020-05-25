@@ -1,8 +1,8 @@
 # MVP List
 
-Below are the features necessary for a Minimum Viable Product (MVP), along with bonus features that I'll add if I have enough time.
+Below are the features necessary for a Minimum Viable Product (MVP), along with bonus features that I'll add if I have enough time. Dates shown are when each feature should be completed by.
 
-### 1. Hosting on Heroku 
+### 1. Hosting on Heroku _06-02-20_
 ### 2. New account creation (sign up), login/logout, guest login (demo)
 * Users can sign up, login, and logout
 * Users can demo the site via guest login
