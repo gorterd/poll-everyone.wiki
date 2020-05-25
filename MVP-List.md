@@ -2,26 +2,26 @@
 
 Below are the features necessary for a Minimum Viable Product (MVP), along with bonus features that I'll add if I have enough time. Dates shown are when each feature should be completed by.
 
-### 1. Hosting on Heroku _06-02-20_
-### 2. New account creation (sign up), login/logout, guest login (demo)
+### 1. Hosting on Heroku (1 day - _02 June 2020_)
+### 2. New account creation (sign up), login/logout, guest login (demo) (1.5 days - _04 June 2020_)
 * Users can sign up, login, and logout
 * Users can demo the site via guest login
 * Users can view and update their account settings via a `My settings` page
 * Certain pages / features are only accessible by logged-in users (`My polls`, `My settings`, creating polls)
-### 3. Questions
+### 3. Questions (1.5 days - _05 June 2020_)
 * Users can create multiple-choice polls, with a title and any number of answer choices
 * Users can select one or more answer choices as being correct
 * Users can edit, duplicate, and delete polls they have created
 * Users can edit title, and add, edit, or delete answer choices while creating or editing the poll
 * User can select multiple polls to bulk delete them
 * Polls are automatically categorized into the `Default` group
-### 4. Web URL for participants to answer poll
+### 4. Web URL for participants to answer poll (1 day - _08 June 2020_)
 * Users have a custom url where participants can respond to any activated poll of said user
 * Users can activate and deactivate polls on their my polls page
 * Participants only see a poll at the response URL when it is activated
 * Participants are prompted to provide a screen name, and can edit their screen name at any time
 * Participants can select one or more answer choices, and can clear their response
-### 5. Live-updated view of poll results
+### 5. Live-updated view of poll results (2.5 days - _10 June 2020_)
 * User can access live poll view for any poll they have created
 * Poll view displays live-updated results from poll responses in the form of a bar graph
 * User can activate or deactivate poll in the poll view
@@ -38,13 +38,13 @@ Below are the features necessary for a Minimum Viable Product (MVP), along with 
     2. Test
     * User can interact with the poll as a participant from the poll view page
     * User does not provide screen name in test view
-### 6. Group/ungroup questions
+### 6. Group/ungroup questions (1 day - _11 June 2020_)
 * All polls belong to a group, and by default belong to the 'Default' group
 * User can create, rename, duplicate, and delete groups
 * User can select a group for a poll while creating the poll
 * User can move a poll from one group to another
 * User can select multiple polls, individually or by selecting the group, and in bulk: move them, lock/unlock them, create a new group containing them, or ungroup them (move them to the Default group)
-### 7. Production README
+### 7. Production README (0.5 days - _12 June 2020_)
 ### Bonus: Text to answer poll
 * Users can join an active poll `session` by texting the presenter's username to a Poll Everyone number
 * Users can interact with a session by using certain keywords:
