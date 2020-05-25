@@ -3,7 +3,7 @@
 Below are the features necessary for a Minimum Viable Product (MVP), along with bonus features that I'll add if I have enough time. Dates shown are when each feature should be completed by.
 
 ### 1. Hosting on Heroku -- _2 June 2020_ (1 day)
-### 2. Sign Up  |  Login/Logout  |  Demo Login -- _4 June 2020_  (1.5 days)
+### 2. Sign Up; Login/Logout; Demo Login -- _4 June 2020_  (1.5 days)
 * Users can sign up, login, and logout
 * Users can demo the site via guest login
 * Users can view and update their account settings via a `My settings` page
