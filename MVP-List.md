@@ -17,7 +17,7 @@ Below are the features necessary for a Minimum Viable Product (MVP), along with 
 * Polls are automatically categorized into the `Default` group
 ### 4. Web URL for Poll Responses -- _8 June 2020_ (1 day)
 * Users have a custom url where participants can respond to any activated poll of said user
-* Users can activate and deactivate polls on their my polls page
+* Users can activate and deactivate polls on their my polls page; only 1 can be active at a time
 * Participants only see a poll at the response URL when it is activated
 * Participants are prompted to provide a screen name, and can edit their screen name at any time
 * Participants can select one or more answer choices, and can clear their response
