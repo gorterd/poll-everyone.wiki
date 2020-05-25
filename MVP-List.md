@@ -2,20 +2,20 @@
 
 Below are the features necessary for a Minimum Viable Product (MVP), along with bonus features that I'll add if I have enough time. Dates shown are when each feature should be completed by.
 
-### 1. Hosting on Heroku -- _02 June 2020_ (1 day)
-### 2. Sign Up  |  Login/Logout  |  Demo Login -- _04 June 2020_  (1.5 days)
+### 1. Hosting on Heroku -- _2 June 2020_ (1 day)
+### 2. Sign Up  |  Login/Logout  |  Demo Login -- _4 June 2020_  (1.5 days)
 * Users can sign up, login, and logout
 * Users can demo the site via guest login
 * Users can view and update their account settings via a `My settings` page
 * Certain pages / features are only accessible by logged-in users (`My polls`, `My settings`, creating polls)
-### 3. Questions -- _05 June 2020_ (1.5 days)
+### 3. Questions -- _5 June 2020_ (1.5 days)
 * Users can create multiple-choice polls, with a title and any number of answer choices
 * Users can select one or more answer choices as being correct
 * Users can edit, duplicate, and delete polls they have created
 * Users can edit title, and add, edit, or delete answer choices while creating or editing the poll
 * User can select multiple polls to bulk delete them
 * Polls are automatically categorized into the `Default` group
-### 4. Web URL for Poll Responses -- _08 June 2020_ (1 day)
+### 4. Web URL for Poll Responses -- _8 June 2020_ (1 day)
 * Users have a custom url where participants can respond to any activated poll of said user
 * Users can activate and deactivate polls on their my polls page
 * Participants only see a poll at the response URL when it is activated
