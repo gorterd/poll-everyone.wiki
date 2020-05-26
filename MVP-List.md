@@ -68,7 +68,7 @@ Below are the features necessary for a Minimum Viable Product (MVP), along with 
 * User can see list of all reports on the Reports page, with title, type, # polls, time of most recent response, time since last updated
 * User can create, delete, and sort reports (by title, type, and last updated) on Reports page
 ### Bonus: Additional question types, surveys
-* User can create other poll (`activity`) types: open ended questions (participants submit their own text response), Q&A questions (answers can be upvoted or downvoted), word clouds (open ended, duplicate answers appear larger and form a word cloud), and clickable images (user maps particular regions in the image to answer choices, responses are mapped to answer choices by the region in which the participant clicked / tapped)
+* User can create other poll types: open ended questions (participants submit their own text response), Q&A questions (answers can be upvoted or downvoted), word clouds (open ended, duplicate answers appear larger and form a word cloud), and clickable images (user maps particular regions in the image to answer choices, responses are mapped to answer choices by the region in which the participant clicked / tapped)
 * Live poll view displays results according to poll type: text boxes (open ended), answer list with net upvotes (Q&A), word cloud, and image with pins (clickable image)
 * Users can create surveys: a collection of polls that are taken in sequence by participants. Live survey view shows each finished submission as a green bar, number of submissions, and number underway
 * Users can convert groups to surveys and vice versa
