@@ -46,19 +46,19 @@ Below are the features necessary for a Minimum Viable Product (MVP), along with 
 * User can select multiple polls, individually or by selecting the group, and in bulk: move them, lock/unlock them, create a new group containing them, or ungroup them (move them to the Default group)
 ### 7. Production README -- (0.5 days - _12 June 2020_)
 ### Bonus: Text to answer poll
-* Users can join an active poll `session` by texting the presenter's username to a Poll Everyone number
-* Users can interact with a session by using certain keywords:
-    * `LEAVE` to leave a session
+* Users can join a presentation (active poll session) by texting the presenter's username to a Poll Everyone number
+* Users can interact with a presentation by using certain keywords:
+    * `LEAVE` to leave a presentation
     * `A`/`B`/etc to select answer choice A, B, etc
     * `CLEAR`/`UNDO` to clear their response(s)
 * Presenter can test a text message response in poll view (as an addition to testing a web response)
 * Presenter can configure a poll to only accept web responses, only accept text message responses, or both
 ### Bonus: Reports
 * Users can see the number of responses to a poll in the `my polls` view, clicking this brings a user to the poll's results view
-* Results view includes the following information about the poll's current session / run:
+* Results view includes the following information about the poll's responses (current run):
     * Summary: each answer choice and how many people selected it
     * Individual responses: table of each response, with answer choice, screen name of respondent, & time of submission
-* When user clears results, doing so archives all responses from session as a `run` and is viewable in the polls' results view 
+* When user clears results, doing so archives all responses as a `run` and is viewable in the polls' results view 
 * Users can also generate reports for one or more polls
 * To generate report, user selects which polls to include, gives report a name, and (additional bonus) selects the type of report to generate (initially will only be Executive Summary)
 * Executive Summary report includes:
