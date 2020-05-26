@@ -2,6 +2,16 @@
 {
    entities: {
       users: {
+         3: {
+            id: 3
+            username: 
+            email:
+         },
+         7: {
+            id:
+            username:
+            email:
+         }
       },
       polls: {
       },
@@ -20,6 +30,8 @@
       surveys: {
       },
       runs: {
+      },
+      votes: {
       }
    },
    ui: {
