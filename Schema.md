@@ -102,6 +102,8 @@
 | `updated_at`      | datetime  | not null                       |
 
 ## `surveys` (bonus)
+| column name     | date type | details                        |
+|-----------------|:-----------|:--------------------------------|
 | `id`              | integer   | not null, primary key, indexed |
 | `title`           | string    | not null    |
 | `locked`           | boolean    | not null, default false               |
@@ -113,6 +115,8 @@
 | `updated_at`      | datetime  | not null                       |
 
 ## `votes` (bonus)
+| column name     | date type | details                        |
+|-----------------|:-----------|:--------------------------------|
 | `id`              | integer   | not null, primary key, indexed |
 | `value`           | integer    | not null    |
 | `response_id`        | integer    | not null, indexed, foreign key      |
