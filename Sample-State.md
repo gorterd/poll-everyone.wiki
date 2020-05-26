@@ -1,1 +1,10 @@
-sample state
+`{
+    entities: {
+    },
+    ui: {
+    },
+    errors: {
+    },
+    session: {
+    }
+}`
