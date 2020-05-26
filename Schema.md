@@ -13,7 +13,7 @@
 | `activatable_type`        | string    | optional     |
 | `created_at`      | datetime  | not null                       |
 | `updated_at`      | datetime  | not null                       |
-* `response_url` is the url from which participants can respond to a user's active poll / survey
+* `presentation_url` is the url from which participants can respond to a user's active poll / survey
 * `activatable_id`/`type` represents a polymorphic belongs_to association with the user's active poll / survey
 
 ## `polls`
