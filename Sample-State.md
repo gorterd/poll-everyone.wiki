@@ -9,9 +9,9 @@
             presentationUrl: "/presentations/bojack_horseman98",
             activatableType: "poll",
             activatableId: 12,
-            groups: [2, 64],
-            reports: [3, 8, 9],
-            presentationParticipants: [13,18,19]
+            groupIds: [2, 64],
+            reportIds: [3, 8, 9],
+            ownPresentationParticipantIds: [13,18,19]
          },
       },
       polls: {
@@ -24,8 +24,8 @@
             allowChanges: false,
             allowAnonymous: false,
             numResponsesAllowed: 1,
-            answerOptions: [2,4,7],
-            runs: [95, 167],
+            answerOptionIds: [2,4,7],
+            runIds: [95, 167],
             imageUrl: "/assets/images/hollywoo.png",
             currentRunId: 167
          },
@@ -52,18 +52,18 @@
          2: {
             id: 2,
             title: "Default"
-            polls: [12, 24],
-            surveys: [15, 18]
+            pollIds: [12, 24],
+            surveyIds: [15, 18]
          },
       },
       unregisteredParticipants: {
          55: {
             id: 55,
-            presentationParticipants: [13,18,19]
+            presentationParticipantIds: [13,18,19]
          },
          68: {
             id: 68,
-            presentationParticipants: [21,26,79]
+            presentationParticipantIds: [21,26,79]
          },
       },
       presentationParticipants: {
@@ -71,9 +71,7 @@
             id: 13,
             screenName: "PrincessCaroline",
             presenterId: 3,
-            activatableType: "poll",
-            activatableId: 12,
-            responses: [33],
+            ownResponseIds: [12,15],
             updatedAt: 2020-05-26 22:14:23 -0400
          },
       },
@@ -86,7 +84,7 @@
       reports: {
          66: {
             id: 66,
-            polls: [9,14,44],
+            pollIds: [9,14,44],
             userId: 3,
             type: 'executiveSummary',
             title: 'birthday party',
@@ -102,13 +100,13 @@
             locked: false,
             allowAnonymous: false,
             numResponsesAllowed: 1,
-            polls: [12,14,117],
+            pollIds: [12,14,117],
          },
       },
       runs: {
          96 {
             id: 96,
-            responses: [19,24,42],
+            responseIds: [19,24,42],
             pollId: 12,
             title: 'Run 2',
             createdAt: 2020-05-26 22:14:23 -0400
