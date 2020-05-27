@@ -123,6 +123,7 @@
 | `title`           | string    | not null    |
 | `type`           | string    | not null    |
 | `all_runs`       | boolean  | not null, default false |
+| `user_id`        | integer    | not null, indexed, foreign key      |
 | `created_at`      | datetime  | not null                       |
 | `updated_at`      | datetime  | not null                       |
 
