@@ -51,7 +51,7 @@
       groups: {
          2: {
             id: 2,
-            title: "Default"
+            title: "Default",
             pollIds: [12, 24],
             surveyIds: [15, 18]
          },
