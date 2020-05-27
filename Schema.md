@@ -65,6 +65,15 @@
 | `updated_at`      | datetime  | not null                       |
 | `run_id`        | integer    | (bonus) not null, indexed, foreign key      |
 
+## `groups`
+| column name     | date type | details                        |
+|-----------------|:-----------|:--------------------------------|
+| `id`              | integer   | not null, primary key, indexed |
+| `title`           | string    | not null    |
+| `user_id`         | integer    | not null, indexed, foreign key |
+| `created_at`      | datetime  | not null                       |
+| `updated_at`      | datetime  | not null                       |
+
 ## `unregistered_participants`
 | column name     | date type | details                        |
 |-----------------|:-----------|:--------------------------------|
