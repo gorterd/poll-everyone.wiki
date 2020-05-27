@@ -75,12 +75,6 @@
             updatedAt: 2020-05-26 22:14:23 -0400
          },
       },
-      pollReports: {
-         44: {
-            pollId: 78,
-            reportId: 37
-         }
-      },
       reports: {
          66: {
             id: 66,
@@ -122,7 +116,7 @@
    },
    ui: {
       loading: false,
-      modal: "createPoll"
+      modal: "selectReportType"
    },
    errors: {
       login: ['Invalid username and/or password'],
