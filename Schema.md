@@ -14,7 +14,7 @@
 | `created_at`      | datetime  | not null                       |
 | `updated_at`      | datetime  | not null                       |
 * `presentation_url` is the url from which participants can respond to a user's active poll / survey
-* `activatable_id`/`type` represents a polymorphic belongs_to association with the user's active poll / survey
+* `activatable_id`/`type` represents a polymorphic belongs_to association with the user's active poll / survey (if I merge polls / surveys would not to be polymorphic)
 
 ## `polls`
 | column name     | date type | details                        |
@@ -22,6 +22,7 @@
 | `id`              | integer   | not null, primary key, indexed |
 | `title`           | string    | not null    |
 | `type`           | string    | not null               |
+| `ord`           | integer    | not null               |
 | `locked`           | boolean    | not null, default false               |
 | `allow_changes`       | boolean    | not null, default true      |
 | `allow_anonymous`     | boolean   | not null, default false | 
@@ -31,10 +32,11 @@
 | `created_at`      | datetime  | not null                       |
 | `updated_at`      | datetime  | not null                       |
 | `image_url`           | string    | (bonus), optional              |
-| `survey_id`       | integer    | (bonus) optional, indexed, foreign key      |
+| `survey_id`       | integer    | (bonus) optional, indexed, foreign key / possibly self-join      |
 | `current_run_id`       | integer    | (bonus) indexed, foreign key      |
 * `current_run_id` points to the run that responses to a poll at any given moment should belong to
-* type: the type of poll, such as word choice, open-ended, or clickable image 
+* type: the type of poll, such as word choice, open-ended, clickable image, or possibly survey 
+* ord: location / index of poll within group
 
 ## `answer_options`
 | column name     | date type | details                        |
@@ -76,7 +78,7 @@
 | column name     | date type | details                        |
 |-----------------|:-----------|:--------------------------------|
 | `id`              | integer   | not null, primary key, indexed |
-| `name`           | string    | optional    |
+| `screen_name`           | string    | optional    |
 | `participatable_id`           | integer    | not null, index, foreign key         |
 | `participatable_type`           | string    | not null, index      |
 | `presenter_id`           | integer    | not null, index, foreign key         |
@@ -93,11 +95,24 @@
 | `created_at`      | datetime  | not null                       |
 | `updated_at`      | datetime  | not null                       |
 
+## `pollReports` (bonus)
+| column name     | date type | details                        |
+|-----------------|:-----------|:--------------------------------|
+| `id`              | integer   | not null, primary key, indexed |
+| `poll_id`           | integer    | not null, indexed, foreign key    |
+| `report_id`           | integer    | not null, indexed, foreign key    |
+| `created_at`      | datetime  | not null                       |
+| `updated_at`      | datetime  | not null                       |
+* joins table between polls and and reports
+* [`poll_id`, `report_id`] is unique
+
 ## `reports` (bonus)
 | column name     | date type | details                        |
 |-----------------|:-----------|:--------------------------------|
 | `id`              | integer   | not null, primary key, indexed |
 | `title`           | string    | not null    |
+| `type`           | string    | not null    |
+| `all_runs`       | boolean  | not null, default false |
 | `created_at`      | datetime  | not null                       |
 | `updated_at`      | datetime  | not null                       |
 
@@ -106,6 +121,7 @@
 |-----------------|:-----------|:--------------------------------|
 | `id`              | integer   | not null, primary key, indexed |
 | `title`           | string    | not null    |
+| `ord`           | integer    | not null               |
 | `locked`           | boolean    | not null, default false               |
 | `allow_anonymous`       | boolean    | not null, default false      |
 | `num_responses_allowed`       | integer    | not null, default 1      |
@@ -113,6 +129,7 @@
 | `group_id`       | integer    | not null, indexed, foreign key      |
 | `created_at`      | datetime  | not null                       |
 | `updated_at`      | datetime  | not null                       |
+* might merge with polls
 
 ## `votes` (bonus)
 | column name     | date type | details                        |
