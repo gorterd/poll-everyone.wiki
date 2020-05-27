@@ -7,3 +7,5 @@ Poll Everyone, a clone of [Poll Everywhere](https://www.polleverywhere.com/), is
 * [MVP List](/gorterd/poll-everyone/wiki/MVP-List)
 * [Schema](/gorterd/poll-everyone/wiki/Schema)
 * [Sample State](/gorterd/poll-everyone/wiki/Sample-State)
+* [Backend Routes](/gorterd/poll-everyone/wiki/Backend-Routes)
+* [Frontend Routes & Components](/gorterd/poll-everyone/wiki/Frontend-Routes)
