@@ -92,6 +92,7 @@
 |-----------------|:-----------|:--------------------------------|
 | `id`              | integer   | not null, primary key, indexed |
 | `title`           | string    | not null    |
+| `poll_id`    | integer | not null, indexed, foreign key |
 | `created_at`      | datetime  | not null                       |
 | `updated_at`      | datetime  | not null                       |
 
