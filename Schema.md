@@ -95,7 +95,7 @@
 | `created_at`      | datetime  | not null                       |
 | `updated_at`      | datetime  | not null                       |
 
-## `pollReports` (bonus)
+## `poll_reports` (bonus)
 | column name     | date type | details                        |
 |-----------------|:-----------|:--------------------------------|
 | `id`              | integer   | not null, primary key, indexed |
