@@ -13,11 +13,6 @@
             reports: [3, 8, 9],
             presentationParticipants: [13,18,19]
          },
-         7: {
-            id:
-            username:
-            email:
-         }
       },
       polls: {
          12: {
