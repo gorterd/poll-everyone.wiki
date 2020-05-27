@@ -129,7 +129,7 @@
    errors: {
       login: ['Invalid username and/or password'],
       signup: ['Password must be at least 6 characters'],
-      pollForm: ['Please enter a title a title'],
+      pollForm: ['Please enter a title'],
    },
    session: {
       currentType: 'registeredUser',
