@@ -16,7 +16,7 @@
       },
       polls: {
          12: {
-            id: 12
+            id: 12,
             title: "Where is the missing letter supposed to be?",
             ord: 1,
             type: "multiple_choice",
