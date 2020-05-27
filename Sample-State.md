@@ -37,7 +37,7 @@
             body: "after the O",
             correct: true,
             region: "150, 150, 200, 200",
-             responses: [14,15,16]
+            responses: [14,15,16]
           },
       },
       responses: {
