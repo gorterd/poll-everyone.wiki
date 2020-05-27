@@ -96,7 +96,7 @@
       },
       surveys: {
          22: {
-            id: 22
+            id: 22,
             title: "facts about mr peanut butter",
             ord: 4,
             locked: false,
