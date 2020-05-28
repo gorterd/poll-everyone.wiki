@@ -1,3 +1,103 @@
-## Basic Structure
+ - Root
+	 - / PresenterApp
+		 - Navbar
+		 - [routed content]
+	 - /participate  ParticipateApp
+		 - ParticipateHeader
+		 - [routed content]
 
-## Routes & Components
+Presenter App
+- / 
+	- HomeSplash
+	- Footer
+- /login
+	- LoginForm
+- /signup/splash
+	- Signup Splash
+- /signup/create
+	- SignupForm
+- /account
+	- EditAccountForm
+- /polls
+	- MyPollsSidebar
+	- MyPollsToolbar
+		- ToolbarButton (multiple)
+		- ToolbarSearch
+	- MyPollsContainer
+		- GroupContainer (multiple)
+			- GroupHeader
+			- PollListItem (multiple)
+- /create
+	- CreatePollHeader
+		- CreatePollOption
+	- CreatePollFormContainer
+		- MultipleChoiceForm (conditionally rendered?)
+			- CreatePollAnswerOption (multiple)
+	- CreatePollFooter
+- /poll/:poll-id exact
+	- PresentationContainer
+		- PresentationResults
+		- PresentationSettings
+- /poll/:poll-id (not exact)
+ 	- PollSidebar
+		- PollSidebarTabs
+		- SidebarContent
+			- SidebarSettingsList
+				- SidebarSettingsItem
+			- PollResponseTest
+				- PollResponseContainer
+					- PollResponseOption (multiple)
+		- PollSidebarBottomToolbar
+- /poll/:poll-id/edit
+	- EditPollForm
+		- EditPollAnswerOption (multiple)
+- /poll/:poll-id/results (won't show PollSidebar)
+	- MyPollsSidebar (reused)
+	- ResultsContainer
+		- ResultsSummary
+		- ResultsResponsesList
+			- ResultsResponsesHeader
+			- ResultsResponsesListItem
+	- ResultsSidebar
+		- RunsList
+	- Footer (reused)
+- /reports
+	- ReportsToolbar
+		- ReportsToolbarButton
+		- ReportsToolbarSearch
+	- ReportsIndexTable
+		- ReportsIndexHeader
+		- ReportsIndexItem
+	- CreateReportModal
+		- CreateReportHeader
+		- CreateReportOptions (conditional render)
+		- CreateReportSelectPolls (conditional render)
+			- SelectPollsHeader
+			- MyPollsContainer (reused - for selecting polls)
+		- CreateReportBottomNav
+- /reports/:report-id
+	- ReportMain
+		- ReportMainHeader
+		- ReportMainSummary
+		- ReportPollDetails (multiple)
+			- ReportPollDetailsTable
+	- ReportSidebar
+		- ReportSidebarHeader
+		- SidebarContent (reused)
+			- ReportPollsPicker
+				- ReportPollsPickerItem
+			- SidebarSettings (reused - for selecting run)
+				- SidebarSettingsItem
+
+ParticipantApp
+
+
+- /
+	- JoinPresentationForm
+- /:presentation-url
+	- ChooseScreenNameModal
+		- ScreenName
+	- EditScreenNameModal
+	- PollResponseContainer
+		- PollResponseOption (multiple)
+
