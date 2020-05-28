@@ -1,45 +1,45 @@
- - Root
-	 - / PresenterApp
-		 - Navbar
+- `Root`
+	- `/` `PresenterApp`
+		 - `Navbar`
 		 - [routed content]
-	 - /participate  ParticipateApp
-		 - ParticipateHeader
+	- `/participate`  `ParticipateApp`
+		 - `ParticipateHeader`
 		 - [routed content]
 
 Presenter App
-- / 
-	- HomeSplash
-	- Footer
-- /login
-	- LoginForm
-- /signup/splash
-	- Signup Splash
-- /signup/create
-	- SignupForm
-- /account
-	- EditAccountForm
-- /polls
-	- MyPollsSidebar
-	- MyPollsToolbar
+- `/` 
+	- `HomeSplash`
+	- `Footer`
+- `/login`
+	- `LoginForm`
+- `/signup/splash`
+	- `SignupSplash`
+- `/signup/create`
+	- `SignupForm`
+- `/account`
+	- `EditAccountForm`
+- `/polls`
+	- `MyPollsSidebar`
+	- `MyPollsToolbar`
 		- ToolbarButton (multiple)
 		- ToolbarSearch
-	- MyPollsContainer
+	- `MyPollsContainer`
 		- GroupContainer (multiple)
 			- GroupHeader
 			- PollListItem (multiple)
-- /create
-	- CreatePollHeader
+- `/create`
+	- `CreatePollHeader`
 		- CreatePollOption
-	- CreatePollFormContainer
+	- `CreatePollFormContainer`
 		- MultipleChoiceForm (conditionally rendered?)
 			- CreatePollAnswerOption (multiple)
 	- CreatePollFooter
-- /poll/:poll-id exact
-	- PresentationContainer
+- `/poll/:poll-id exact`
+	- `PresentationContainer`
 		- PresentationResults
 		- PresentationSettings
-- /poll/:poll-id (not exact)
- 	- PollSidebar
+- `/poll/:poll-id` (not exact)
+ 	- `PollSidebar`
 		- PollSidebarTabs
 		- SidebarContent
 			- SidebarSettingsList
@@ -48,40 +48,40 @@ Presenter App
 				- PollResponseContainer
 					- PollResponseOption (multiple)
 		- PollSidebarBottomToolbar
-- /poll/:poll-id/edit
-	- EditPollForm
+- `/poll/:poll-id/edit`
+	- `EditPollForm`
 		- EditPollAnswerOption (multiple)
-- /poll/:poll-id/results (won't show PollSidebar)
-	- MyPollsSidebar (reused)
-	- ResultsContainer
+- `/poll/:poll-id/results` (won't show PollSidebar)
+	- `MyPollsSidebar` (reused)
+	- `ResultsContainer`
 		- ResultsSummary
 		- ResultsResponsesList
 			- ResultsResponsesHeader
 			- ResultsResponsesListItem
-	- ResultsSidebar
+	- `ResultsSidebar`
 		- RunsList
-	- Footer (reused)
-- /reports
-	- ReportsToolbar
+	- `Footer` (reused)
+- `/reports`
+	- `ReportsToolbar`
 		- ReportsToolbarButton
 		- ReportsToolbarSearch
-	- ReportsIndexTable
+	- `ReportsIndexTable`
 		- ReportsIndexHeader
 		- ReportsIndexItem
-	- CreateReportModal
+	- `CreateReportModal`
 		- CreateReportHeader
 		- CreateReportOptions (conditional render)
 		- CreateReportSelectPolls (conditional render)
 			- SelectPollsHeader
 			- MyPollsContainer (reused - for selecting polls)
 		- CreateReportBottomNav
-- /reports/:report-id
-	- ReportMain
+- `/reports/:report-id`
+	- `ReportMain`
 		- ReportMainHeader
 		- ReportMainSummary
 		- ReportPollDetails (multiple)
 			- ReportPollDetailsTable
-	- ReportSidebar
+	- `ReportSidebar`
 		- ReportSidebarHeader
 		- SidebarContent (reused)
 			- ReportPollsPicker
@@ -92,12 +92,12 @@ Presenter App
 ParticipantApp
 
 
-- /
-	- JoinPresentationForm
-- /:presentation-url
-	- ChooseScreenNameModal
-		- ScreenName
-	- EditScreenNameModal
-	- PollResponseContainer
-		- PollResponseOption (multiple)
+- `/`
+	- `JoinPresentationForm`
+- `/:presentation-url`
+	- `ChooseScreenNameModal`
+		- `ScreenName`
+	- `EditScreenNameModal`
+	- `PollResponseContainer`
+		- `PollResponseOption` (multiple)
 
