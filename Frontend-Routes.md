@@ -2,7 +2,7 @@
 	- `/` `PresenterApp`
 		 - `Navbar`
 		 - [routed content]
-	- `/participate`  `ParticipateApp`
+	- `/participate`  `ParticipantApp`
 		 - `ParticipateHeader`
 		 - [routed content]
 
@@ -21,73 +21,73 @@ Presenter App
 - `/polls`
 	- `MyPollsSidebar`
 	- `MyPollsToolbar`
-		- ToolbarButton (multiple)
-		- ToolbarSearch
+		- `ToolbarButton` (multiple)
+		- `ToolbarSearch`
 	- `MyPollsContainer`
-		- GroupContainer (multiple)
-			- GroupHeader
-			- PollListItem (multiple)
+		- `GroupContainer` (multiple)
+			- `GroupHeader`
+			- `PollListItem` (multiple)
 - `/create`
 	- `CreatePollHeader`
-		- CreatePollOption
+		- `CreatePollOption`
 	- `CreatePollFormContainer`
-		- MultipleChoiceForm (conditionally rendered?)
-			- CreatePollAnswerOption (multiple)
-	- CreatePollFooter
+		- `MultipleChoiceForm` (conditionally rendered?)
+			- `CreatePollAnswerOption` (multiple)
+	- `CreatePollFooter`
 - `/poll/:poll-id exact`
 	- `PresentationContainer`
-		- PresentationResults
-		- PresentationSettings
+		- `PresentationResults`
+		- `PresentationSettings`
 - `/poll/:poll-id` (not exact)
  	- `PollSidebar`
-		- PollSidebarTabs
-		- SidebarContent
-			- SidebarSettingsList
-				- SidebarSettingsItem
-			- PollResponseTest
-				- PollResponseContainer
-					- PollResponseOption (multiple)
-		- PollSidebarBottomToolbar
+		- `PollSidebarTabs`
+		- `SidebarContent`
+			- `SidebarSettingsList`
+				- `SidebarSettingsItem`
+			- `PollResponseTest`
+				- `PollResponseContainer`
+					- `PollResponseOption` (multiple)
+		- `PollSidebarBottomToolbar`
 - `/poll/:poll-id/edit`
 	- `EditPollForm`
-		- EditPollAnswerOption (multiple)
+		- `EditPollAnswerOption` (multiple)
 - `/poll/:poll-id/results` (won't show PollSidebar)
 	- `MyPollsSidebar` (reused)
 	- `ResultsContainer`
-		- ResultsSummary
-		- ResultsResponsesList
-			- ResultsResponsesHeader
-			- ResultsResponsesListItem
+		- `ResultsSummary`
+		- `ResultsResponsesList`
+			- `ResultsResponsesHeader`
+			- `ResultsResponsesListItem`
 	- `ResultsSidebar`
-		- RunsList
+		- `RunsList`
 	- `Footer` (reused)
 - `/reports`
 	- `ReportsToolbar`
-		- ReportsToolbarButton
-		- ReportsToolbarSearch
+		- `ReportsToolbarButton`
+		- `ReportsToolbarSearch`
 	- `ReportsIndexTable`
-		- ReportsIndexHeader
-		- ReportsIndexItem
+		- `ReportsIndexHeader`
+		- `ReportsIndexItem`
 	- `CreateReportModal`
-		- CreateReportHeader
-		- CreateReportOptions (conditional render)
-		- CreateReportSelectPolls (conditional render)
-			- SelectPollsHeader
-			- MyPollsContainer (reused - for selecting polls)
-		- CreateReportBottomNav
+		- `CreateReportHeader`
+		- `CreateReportOptions` (conditional render)
+		- `CreateReportSelectPolls` (conditional render)
+			- `SelectPollsHeader`
+			- `MyPollsContainer` (reused - for selecting polls)
+		- `CreateReportBottomNav`
 - `/reports/:report-id`
 	- `ReportMain`
-		- ReportMainHeader
-		- ReportMainSummary
-		- ReportPollDetails (multiple)
-			- ReportPollDetailsTable
+		- `ReportMainHeader`
+		- `ReportMainSummary`
+		- `ReportPollDetails` (multiple)
+			- `ReportPollDetailsTable`
 	- `ReportSidebar`
-		- ReportSidebarHeader
-		- SidebarContent (reused)
-			- ReportPollsPicker
-				- ReportPollsPickerItem
-			- SidebarSettings (reused - for selecting run)
-				- SidebarSettingsItem
+		- `ReportSidebarHeader`
+		- `SidebarContent` (reused)
+			- `ReportPollsPicker`
+				- `ReportPollsPickerItem`
+			- `SidebarSettings` (reused - for selecting run)
+				- `SidebarSettingsItem`
 
 ParticipantApp
 
