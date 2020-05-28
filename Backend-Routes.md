@@ -17,8 +17,9 @@
 * `DELETE /api/unregistered_participants/:unregistered_participant_id` -- delete pseudo-account
 
 ### presentation_participants
-* `POST /api/unregistered_participants` -- create pseudo-account
-* `DELETE /api/unregistered_participants/:unregistered_participant_id` -- delete pseudo-account
+* `POST /api/users/:user_id/presentation_participants` -- create user-presenter join with optional screen name
+* `PATCH /api/presentation_participants/:presentation_participant_id` -- update (screen name)
+* `DELETE /api/presentation_participants/:presentation_participant_id` -- delete link
 
 ### polls
 * `POST /api/polls` -- create poll
