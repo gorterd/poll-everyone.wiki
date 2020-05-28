@@ -64,4 +64,4 @@
 * `GET /api/reports/:report_id` -- get complete report info
 * `GET /api/users/:user_id/reports` -- get all user's reports, limited info
 
-_### Add votes, runs if time (bonus)_
+### _Add votes, runs if time (bonus)_
