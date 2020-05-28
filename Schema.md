@@ -8,7 +8,6 @@
 | `email`           | string    | not null, indexed, unique      |
 | `password_digest` | string    | not null, unique               |
 | `session_token`   | string    | not null, indexed, unique      |
-| `presentation_url`           | string    | not null, unique    |
 | `activatable_id`        | integer    | optional, indexed, foreign key       |
 | `activatable_type`        | string    | optional     |
 | `created_at`      | datetime  | not null                       |
