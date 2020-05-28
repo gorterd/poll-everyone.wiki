@@ -51,6 +51,12 @@
 * `GET /api/runs/:run_id/responses` -- get all run's responses
 * `GET /api/polls/:poll_id/users/:user_id/responses` -- get users responses as a participant to a poll
 
+### groups
+* `POST /api/groups` -- create group
+* `PATCH /api/groups/:group_id` -- update group
+* `DELETE /api/groups/:group_id` -- delete group
+* `GET /api/users/:user_id/groups` -- get all user's groups with polls
+
 ### reports
 * `POST /api/reports` -- create report
 * `PATCH /api/reports/:report_id` -- update report
