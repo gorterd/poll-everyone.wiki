@@ -63,3 +63,5 @@
 * `DELETE /api/reports/:report_id` -- delete report
 * `GET /api/reports/:report_id` -- get complete report info
 * `GET /api/users/:user_id/reports` -- get all user's reports, limited info
+
+Add votes, runs if time (bonus)
