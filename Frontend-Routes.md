@@ -1,3 +1,4 @@
+### Basic Structure
 - `Root`
 	- `/` `PresenterApp`
 		 - `Navbar`
@@ -6,7 +7,7 @@
 		 - `ParticipateHeader`
 		 - [routed content]
 
-Presenter App
+### Presenter App
 - `/` 
 	- `HomeSplash`
 	- `Footer`
@@ -89,9 +90,7 @@ Presenter App
 			- `SidebarSettings` (reused - for selecting run)
 				- `SidebarSettingsItem`
 
-ParticipantApp
-
-
+### ParticipantApp
 - `/`
 	- `JoinPresentationForm`
 - `/:presentation-url`
