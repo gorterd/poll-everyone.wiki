@@ -3,7 +3,7 @@
 
 ## API
 ### users
-* `POST /api/users/`  create account
+* `POST /api/users/` -- create account
 
 ### polls
 ### responses
