@@ -6,7 +6,6 @@
             id: 3,
             username: "bojack_horseman98",
             email: "horsinaround@gmail.com",
-            presentationUrl: "/presentations/bojack_horseman98",
             activatableType: "poll",
             activatableId: 12,
             groupIds: [2, 64],
